@@ -1,0 +1,21 @@
+[{
+  "_id": {
+    "$oid": "6b0a4fbc566de6888c89fcb7"
+  },
+  "ClientId": "6b0a4e72566de6888c89fcad",
+  "InvoiceNumber": "FAC-001"
+},
+{
+  "_id": {
+    "$oid": "6b0a4fd4566de6888c89fcb9"
+  },
+  "ClientId": "6b0a4ec6566de6888c89fcaf",
+  "InvoiceNumber": "FAC-002"
+},
+{
+  "_id": {
+    "$oid": "6b0a4ff1566de6888c89fcbb"
+  },
+  "ClientId": "6b0a4f09566de6888c89fcb1",
+  "InvoiceNumber": "FAC-003"
+}]
